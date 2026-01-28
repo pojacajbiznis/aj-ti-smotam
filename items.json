@@ -1,0 +1,146 @@
+{
+    "item_0": {
+        "key": "aj-ti-smotam-piletinu",
+        "name": "Aj ti smotam piletinu",
+        "img": "https://imageproxy.wolt.com/assets/685ba192614bb013e9314ca2",
+        "desc": ""
+    },
+    "item_1": {
+        "key": "nutella-plazma",
+        "name": "Nutella plazma",
+        "img": "https://imageproxy.wolt.com/assets/6853ff462ae352e4b7d13e32",
+        "desc": ""
+    },
+    "item_2": {
+        "key": "aj-ti-smotam-svinjetinu",
+        "name": "Aj ti smotam svinjetinu",
+        "img": "https://imageproxy.wolt.com/assets/685ba05e614bb013e9314c6f",
+        "desc": ""
+    },
+    "item_3": {
+        "key": "s'-bananom",
+        "name": "S' Bananom",
+        "img": "https://imageproxy.wolt.com/assets/6853ff672ae352e4b7d13e39",
+        "desc": ""
+    },
+    "item_4": {
+        "key": "raznjic",
+        "name": "Ražnjić",
+        "img": "https://imageproxy.wolt.com/assets/6853ff5a2ae352e4b7d13e35",
+        "desc": ""
+    },
+    "item_5": {
+        "key": "nesto-belo",
+        "name": "Nešto belo",
+        "img": "https://imageproxy.wolt.com/assets/6853ff3d2ae352e4b7d13e30",
+        "desc": ""
+    },
+    "item_6": {
+        "key": "nutella-slag",
+        "name": "Nutella šlag",
+        "img": "https://imageproxy.wolt.com/assets/6853ff502ae352e4b7d13e34",
+        "desc": ""
+    },
+    "item_7": {
+        "key": "aj-ti-smotam-dorucak",
+        "name": "Aj ti smotam doručak",
+        "img": "https://imageproxy.wolt.com/assets/685ba0fefde5cbbcef53e239",
+        "desc": ""
+    },
+    "item_8": {
+        "key": "aj-ti-smotam-tunjevinu",
+        "name": "Aj ti smotam tunjevinu",
+        "img": "https://imageproxy.wolt.com/assets/685ba087614bb013e9314c78",
+        "desc": ""
+    },
+    "item_9": {
+        "key": "aj-ti-smotam-piletinu",
+        "name": "Aj ti smotam piletinu",
+        "img": "https://imageproxy.wolt.com/assets/685ba15cf43200b6b520163c",
+        "desc": ""
+    },
+    "item_10": {
+        "key": "aj-ti-smotam-svinjetinu",
+        "name": "Aj ti smotam svinjetinu",
+        "img": "https://imageproxy.wolt.com/assets/685ba05e614bb013e9314c6f",
+        "desc": ""
+    },
+    "item_11": {
+        "key": "aj-ti-smotam-tunjevinu",
+        "name": "Aj ti smotam tunjevinu",
+        "img": "https://imageproxy.wolt.com/assets/685ba087614bb013e9314c78",
+        "desc": ""
+    },
+    "item_12": {
+        "key": "aj-ti-smotam-dorucak",
+        "name": "Aj ti smotam doručak",
+        "img": "https://imageproxy.wolt.com/assets/685ba0fefde5cbbcef53e239",
+        "desc": ""
+    },
+    "item_13": {
+        "key": "nutella-plazma",
+        "name": "Nutella plazma",
+        "img": "https://imageproxy.wolt.com/assets/6853ff462ae352e4b7d13e32",
+        "desc": ""
+    },
+    "item_14": {
+        "key": "nutella-slag",
+        "name": "Nutella šlag",
+        "img": "https://imageproxy.wolt.com/assets/6853ff502ae352e4b7d13e34",
+        "desc": ""
+    },
+    "item_15": {
+        "key": "s'-dzemom",
+        "name": "S' Džemom",
+        "img": "https://imageproxy.wolt.com/assets/6853ff6e0eaf2b3c054ec83d",
+        "desc": ""
+    },
+    "item_16": {
+        "key": "s'-bananom",
+        "name": "S' Bananom",
+        "img": "https://imageproxy.wolt.com/assets/6853ff672ae352e4b7d13e39",
+        "desc": ""
+    },
+    "item_17": {
+        "key": "nesto-belo",
+        "name": "Nešto belo",
+        "img": "https://imageproxy.wolt.com/assets/6853ff3d2ae352e4b7d13e30",
+        "desc": ""
+    },
+    "item_18": {
+        "key": "raznjic",
+        "name": "Ražnjić",
+        "img": "https://imageproxy.wolt.com/assets/6853ff5a2ae352e4b7d13e35",
+        "desc": ""
+    },
+    "item_19": {
+        "key": "napravi-svoju-palacinku",
+        "name": "Napravi svoju palačinku",
+        "img": "https://imageproxy.wolt.com/assets/68548349dbd9c0cb4a5c57c1",
+        "desc": ""
+    },
+    "item_20": {
+        "key": "coca-cola-0.33l",
+        "name": "Coca-cola 0.33l",
+        "img": "https://imageproxy.wolt.com/assets/685483d90eaf2b3c054ed97f",
+        "desc": ""
+    },
+    "item_21": {
+        "key": "coca-cola-zero-0.33l",
+        "name": "Coca-cola zero 0.33l",
+        "img": "https://imageproxy.wolt.com/assets/685483e62ae352e4b7d16080",
+        "desc": ""
+    },
+    "item_22": {
+        "key": "fanta-0.33l",
+        "name": "Fanta 0.33l",
+        "img": "https://imageproxy.wolt.com/assets/685483ca0eaf2b3c054ed97e",
+        "desc": ""
+    },
+    "item_23": {
+        "key": "rosa-0.5l",
+        "name": "Rosa 0.5l",
+        "img": "https://imageproxy.wolt.com/assets/6854843b2ae352e4b7d16085",
+        "desc": ""
+    }
+}
